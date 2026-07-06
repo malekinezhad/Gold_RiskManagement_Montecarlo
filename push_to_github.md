@@ -11,4 +11,4 @@ git remote add origin https://github.com/Malekinezhad/Gold-RiskManagement-Montec
 git push -u origin main
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username. Do not commit API keys, account statements, or broker credentials.
+Replace `Malekinezhad` with your GitHub username. Do not commit API keys, account statements, or broker credentials.
